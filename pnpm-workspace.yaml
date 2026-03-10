@@ -1,0 +1,7 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+approveBuildsAllow: '@nestjs/core,esbuild'
+onlyBuiltDependencies:
+  - "@nestjs/core"
+  - "esbuild"
